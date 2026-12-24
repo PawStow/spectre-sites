@@ -79,7 +79,7 @@ footer{max-width:1020px;margin:56px auto 0;padding:0 40px 50px;color:#e7ece9;fon
 </div></div>
 <section class="own" id="owner"><h2>Is this your ticket book?</h2><div><p>Your license number, issue date, city and phone are off the state's list (December 24, 2026), so those are right. Everything else is there to show you the idea. You tell us what you do, what you charge, when you work, and we change it.</p><p>Say yes and it moves to an address of your own. Say no to our text and this page is gone.</p><p><a class="go" href="../../offer/?site=deangelis-electric">See what's included</a></p></div></section>
 </main>
-<footer>DeAngelis Electric, Huntington Beach, California. C-10 license 1088491, issued March 12, 2022.</footer>
+<footer>DeAngelis Electric, Huntington Beach, California. C-10 license 1088491, issued March 12, 2022. The wording is a sample.</footer>
 <script>
 {const $=i=>document.getElementById(i),run=()=>{const v=i=>$(i).value.trim(),n=v('n'),s=v('s'),w=v('w');const hot=/burn(?!er)|smok(?!e (alarm|detector))|spark|\bfire\b|flame|shock(ed|s)?\b/i.test(w),g=$('go');g.textContent=hot?'Call 911':'Text this ticket';if(hot){g.href='tel:911';return}g.href='sms:+17143938123?&body='+encodeURIComponent('Hi'+(n?', this is '+n:'')+(s?', '+s:'')+'. '+(w?w.replace(/[.!?]*$/,'.'):'I need an electrician.')+' When could you come by?')};$('f').addEventListener('input',run);$('f').addEventListener('submit',e=>{e.preventDefault();$('go').click()})}
 </script>
