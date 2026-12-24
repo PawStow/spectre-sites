@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voss Electrical, Fountain Valley</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Demo website made for Voss Electrical. Not their official site.">
+<meta property="og:title" content="Voss Electrical"><meta property="og:description" content="Demo website. Not their official site.">
+<style>
+@font-face{font-family:"L";font-weight:300;font-style:normal;src:url(../fonts/lexend-latin-300-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"L";font-weight:500;font-style:normal;src:url(../fonts/lexend-latin-500-normal.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body,h1,h2,h3,p,figure,ul,ol,dl,dd,table,blockquote{margin:0;padding:0}ul,ol{list-style:none}body{overflow-x:hidden}img{display:block;max-width:100%}a{color:inherit}h1,h2,h3{text-wrap:balance}p,li,dd,td{text-wrap:pretty}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.demo{display:flex;justify-content:space-between;gap:16px;padding:8px 24px;font-size:14px;line-height:1.35;background:#ffd95a;color:#1a1a1a}.demo a{white-space:nowrap}
+.stick{display:none}
+@media(max-width:820px){.demo{padding:8px 18px;font-size:13px}body{padding-bottom:58px}.stick{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:50;font-size:19px;line-height:1}.stick a{padding:20px 0 19px;text-align:center;text-decoration:none;font-weight:700}.stick a:first-child{background:#1c1c1c;color:#fff}.stick a:last-child{background:#3b6df0;color:#fff}}
+</style>
+<style>
+:root{--w:#e8e4dc;--t:#1f1e1c}
+body{background:var(--w);color:var(--t);font:300 19px/1.55 L,Arial,sans-serif;transition:background .5s,color .5s}
+body.dark{--w:#191a1f;--t:#e9e5dc}
+.wall{min-height:calc(100vh - 36px);display:flex;flex-direction:column;justify-content:space-between;padding:26px 34px 34px;position:relative;overflow:hidden}
+.wall header{display:flex;justify-content:space-between;font-weight:500;position:relative;z-index:1}.wall header a{text-decoration:none}
+.plate{align-self:center;background:#fbfaf7;border-radius:13px;box-shadow:0 1px 0 #fff inset,0 -2px 3px #0001 inset,0 2px 3px #0003,0 22px 44px -18px #0006;padding:clamp(24px,4.6vw,64px) clamp(16px,3.2vw,48px);display:flex;gap:clamp(8px,2vw,30px);position:relative;z-index:1;margin:40px 0}
+.plate:before,.plate:after{content:"";position:absolute;left:0;right:0;height:9px;background:radial-gradient(circle,#c9c5bb 3.4px,#8a867c 4px,#0000 4.6px) 0 0/25% 9px}.plate:before{top:14px}.plate:after{bottom:14px}
+.plate button{width:clamp(66px,14.5vw,196px);aspect-ratio:1/2.06;border:0;border-radius:5px;cursor:pointer;padding:0;color:#1f1e1c;font:500 clamp(54px,12vw,164px)/1 L,Arial,sans-serif;letter-spacing:-.04em;background:linear-gradient(#fff,#f3f1ec 49%,#dcd8cf 51%,#e6e3db);box-shadow:0 0 0 2px #cfcbc1,inset 0 7px 9px -5px #0003;transition:box-shadow .12s}
+.plate button[aria-pressed=true]{background:linear-gradient(#e2dfd7,#d8d4cb 49%,#f5f3ee 51%,#fff);box-shadow:0 0 0 2px #cfcbc1,inset 0 -7px 9px -5px #0003}
+.say{align-self:center;text-align:center;font-size:clamp(21px,2.3vw,31px);line-height:1.3;min-height:2.6em;max-width:25em;position:relative;z-index:1}
+.fan{position:absolute;left:50%;top:-23vw;width:62vw;height:62vw;margin-left:-31vw;opacity:0;transition:opacity .5s}.fan.on{opacity:.1;animation:sp 2.6s linear infinite}@keyframes sp{to{transform:rotate(1turn)}}
+main{background:#fff;color:#1f1e1c}
+.a{max-width:1180px;margin:0 auto;padding:110px 34px 60px}.a h1{font-weight:300;font-size:clamp(38px,5.6vw,84px);line-height:1.02;letter-spacing:-.05em;max-width:12em}
+.a dl{margin-top:70px;display:grid;grid-template-columns:120px 1fr;gap:0}.a dt{font-weight:500;font-size:66px;line-height:1;border-top:1px solid #1f1e1c;padding-top:20px}.a dd{border-top:1px solid #1f1e1c;padding:24px 0 46px}.a dd b{font-weight:500;font-size:25px;line-height:1.2;display:block;margin-bottom:6px}.a dd p{max-width:34em}
+.ask{background:#3b6df0;color:#fff;padding:90px 34px 96px}.ask>div{max-width:1112px;margin:0 auto}.ask h2{font-weight:300;font-size:clamp(38px,5.6vw,84px);line-height:1.02;letter-spacing:-.05em}.ask .r{display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center;margin:32px 0 26px;font-size:27px}.ask .b{background:#fff;color:#1f1e1c;font-weight:500;font-size:20px;line-height:1;padding:20px 24px;border-radius:5px;text-decoration:none}.ask p{max-width:34em}
+.own{max-width:1180px;margin:0 auto;padding:80px 34px;display:grid;grid-template-columns:1fr 1.5fr;gap:44px}.own h2{font-weight:500;font-size:30px;line-height:1.1;letter-spacing:-.03em}.own p+p{margin-top:.8em}.own .go{font-weight:500}
+footer{background:#fff;color:#1f1e1c}footer p{max-width:1180px;margin:0 auto;padding:0 34px 46px;font-size:15px}
+@media(max-width:820px){.wall{padding:18px 16px 24px;min-height:80vh}.plate{padding:36px 14px}.a{padding:64px 18px 24px}.a dl{grid-template-columns:62px 1fr;margin-top:44px}.a dt{font-size:42px}.a dd{padding-bottom:32px}.ask{padding:58px 18px 64px}.ask .r{font-size:23px}.own{grid-template-columns:1fr;gap:14px;padding:56px 18px}footer p{padding:0 18px 40px}}
+</style>
+</head>
+<body>
+<div class="demo"><span>Demo made for Voss Electrical. Not their official website.</span><a href="#owner">Are you the owner?</a></div>
+<section class="wall" id="top"><svg class="fan" id="fan" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="currentColor"><path id="bl" d="M-9 -8C-24-40-22-80-9-96 8-101 21-93 20-80 18-52 12-28 8-8Z"/><use href="#bl" transform="rotate(72)"/><use href="#bl" transform="rotate(144)"/><use href="#bl" transform="rotate(216)"/><use href="#bl" transform="rotate(288)"/><circle r="15"/></g></svg>
+ <header><a href="#top">Voss Electrical</a><a href="tel:+17143168032">714.316.8032</a></header>
+ <div class="plate" id="p" role="group" aria-label="Four light switches that spell Voss"><button type="button" aria-label="First switch, V">V</button><button type="button" aria-label="Second switch, O">O</button><button type="button" aria-label="Third switch, S">S</button><button type="button" aria-label="Fourth switch, S">S</button></div>
+ <p class="say" id="y" role="status">Go on. You were going to anyway.</p></section>
+<main>
+<section class="a"><h1>Every house has one switch that nobody can explain.</h1>
+ <dl><dt>V</dt><dd><b>This one's the light.</b><p>It should come on without a wait or a buzz. If you need a second go at it, the switch is worn out, and that's a small job.</p></dd>
+ <dt>O</dt><dd><b>This one's the fan.</b><p>If it wobbles, the box in the ceiling may have been put there for a light. A fan is heavier and it moves, so it needs a box made for one.</p></dd>
+ <dt>S</dt><dd><b>This one's the outlet by the couch.</b><p>So that's why the lamp quit. Half the outlet goes with the switch. Handy, once you've been told.</p></dd>
+ <dt>S</dt><dd><b>And this one.</b><p>Could be a porch light that's gone, or a wire cut short in a remodel, still live behind the drywall. We trace it. Then we make it do something, or shut it off for good.</p></dd></dl></section>
+<section class="ask" id="ask"><div><h2>Got a mystery switch? We like those.</h2><div class="r"><a class="b" href="sms:+17143168032?&amp;body=Hi%2C%20I%27m%20in%20Fountain%20Valley%20and%20I%20have%20a%20switch%20that%20does%20nothing.%20It%27s%20in%20the%20">Text Voss</a><a href="tel:+17143168032">714.316.8032</a></div><p>Same number for panels, outlets, lights and chargers. If a switch is hot, smells burnt, smokes or sparks, or it has given someone a bad shock, get clear and call <a href="tel:911">911</a>.</p></div></section>
+<section class="own" id="owner"><h2>If your name is on the switch</h2><div><p>We only used what the state lists for you: name, city, phone, license and issue date, read on December 24, 2026. The rest is sample wording and sample pictures until you've had your say.</p><p>Keep it, and it goes to your own web address without the strip on top. Not interested? Answer our text and it comes down.</p><p><a class="go" href="../../offer/?site=voss-electrical">See what's included</a></p></div></section>
+</main>
+<footer><p>Voss Electrical, Fountain Valley, California. C-10 license 1124148, issued July 24, 2024. The wording is a sample.</p></footer>
+<script>
+{const b=[...document.querySelectorAll('#p button')],y=document.getElementById('y'),n=['Nothing happened.','Still nothing.','Did something hum just then?','No. It\'s nothing. Call Voss.'];let k=0;
+const f=[on=>{document.body.classList.toggle('dark',on);return on?'That was the light.':'Ah, there you are.'},on=>{document.getElementById('fan').classList.toggle('on',on);return on?'Ceiling fan. Look up.':'Fan\'s off.'},on=>on?'The lamp by the couch just went off. Told you.':'Lamp\'s back.',()=>n[Math.min(k++,3)]];
+b.forEach((x,i)=>{x.setAttribute('aria-pressed',false);x.onclick=()=>{const on=x.getAttribute('aria-pressed')!=='true';x.setAttribute('aria-pressed',on);y.textContent=f[i](on)}})}
+</script>
+<nav class="stick" aria-label="Contact"><a href="tel:+17143168032">Call</a><a href="#ask">Text</a></nav>
+</body>
+</html>

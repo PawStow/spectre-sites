@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>West Coast Power and Lighting, Huntington Beach</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Demo website made for West Coast Power and Lighting. Not their official site.">
+<meta property="og:title" content="West Coast Power and Lighting"><meta property="og:description" content="Demo website. Not their official site.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Huntington_Beach_Sunset_(52379686685).jpg/1280px-Huntington_Beach_Sunset_(52379686685).jpg">
+<style>
+@font-face{font-family:"J";font-weight:300;font-style:normal;src:url(../fonts/jost-latin-300-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"J";font-weight:400;font-style:normal;src:url(../fonts/jost-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"J";font-weight:600;font-style:normal;src:url(../fonts/jost-latin-600-normal.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body,h1,h2,h3,p,figure,ul,ol,dl,dd,table,blockquote{margin:0;padding:0}ul,ol{list-style:none}body{overflow-x:hidden}img{display:block;max-width:100%}a{color:inherit}h1,h2,h3{text-wrap:balance}p,li,dd,td{text-wrap:pretty}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.demo{display:flex;justify-content:space-between;gap:16px;padding:8px 24px;font-size:14px;line-height:1.35;background:#ffd95a;color:#1a1a1a}.demo a{white-space:nowrap}
+.stick{display:none}
+@media(max-width:820px){.demo{padding:8px 18px;font-size:13px}body{padding-bottom:58px}.stick{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:50;font-size:19px;line-height:1}.stick a{padding:20px 0 19px;text-align:center;text-decoration:none;font-weight:700}.stick a:first-child{background:#f3a25b;color:#1a1420}.stick a:last-child{background:#1a1420;color:#f3a25b}}
+</style>
+<style>
+body{background:#17131d;color:#f4e9dd;font:400 20px/1.5 J,Futura,"Century Gothic",sans-serif}
+.hero{position:relative;height:min(96vh,940px);min-height:600px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#17131d99,#17131d00 32%,#17131d00 55%,#17131dee)}
+.hero>*:not(img){position:relative;z-index:1}
+header{display:flex;justify-content:space-between;gap:20px;padding:26px 36px;font-size:21px;line-height:1.15}.mark{text-decoration:none;font-weight:600}.mark span{display:block;font-weight:400}
+.now{position:absolute!important;left:36px;right:36px;bottom:36px}
+.now p{font-size:clamp(23px,2.5vw,36px);line-height:1.2}
+h1{font-weight:300;font-size:clamp(92px,21.5vw,330px);line-height:.76;letter-spacing:-.07em;margin:.08em 0 .1em -.05em;font-variant-numeric:lining-nums}
+h1 small{font-size:.24em;letter-spacing:-.02em;margin-left:.18em}
+.lead{padding:100px 36px 30px;max-width:1160px;font-weight:300;font-size:clamp(28px,3.7vw,56px);line-height:1.16;letter-spacing:-.02em}
+.yr{padding:70px 36px 40px;max-width:1440px;margin:0 auto}
+.yr ol{display:grid;grid-template-columns:repeat(12,1fr);height:340px;border-top:1px solid #f4e9dd55}
+.yr li{position:relative;border-left:1px solid #f4e9dd2e}.yr li i{position:absolute;left:0;right:3px;top:0;background:linear-gradient(#f3a25b22,#f3a25b)}
+.yr li b{position:absolute;left:8px;font-weight:600;font-size:18px;line-height:1.1}.yr li span{position:absolute;left:8px;bottom:8px;font-size:17px}
+.yr li.on i{background:linear-gradient(#ffd9a855,#ffd9a8)}.yr p{margin-top:14px;font-size:17px;color:#cbbcb0}
+.walk{padding:70px 36px 100px;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);gap:54px 24px}
+.walk article{grid-column:span 2}.walk article:nth-child(2){margin-top:90px}.walk article:nth-child(3){margin-top:30px}.walk article:nth-child(4){grid-column:2/4}.walk article:nth-child(5){grid-column:5/7;margin-top:70px}
+.walk h2{font-weight:300;font-size:43px;line-height:1.02;letter-spacing:-.025em}.walk p{margin-top:10px}
+.ask{background:#f3a25b;color:#1a1420;padding:70px 36px 78px}.ask .w{max-width:1370px;margin:0 auto;display:grid;grid-template-columns:3fr 2fr;gap:50px;align-items:end}
+.ask h2{font-weight:300;font-size:clamp(40px,6.2vw,96px);line-height:.96;letter-spacing:-.045em}.ask .b{display:inline-block;background:#1a1420;color:#f3a25b;font-weight:600;font-size:22px;line-height:1;padding:19px 24px;text-decoration:none;margin-bottom:18px}
+.own{max-width:1440px;margin:0 auto;padding:80px 36px;display:grid;grid-template-columns:1fr 1.4fr;gap:50px}.own h2{font-weight:300;font-size:44px;line-height:1.02;letter-spacing:-.025em}.own p+p{margin-top:.8em}.own .go{font-weight:600}
+footer{max-width:1440px;margin:0 auto;padding:0 36px 50px;font-size:16px;color:#cbbcb0}
+@media(max-width:820px){.hero{height:86vh}header{padding:18px;font-size:19px}header>a+a{display:none}.now{left:18px;right:18px;bottom:26px}.hero img{object-position:62% 100%}h1{font-size:34vw}.lead{padding:60px 18px 10px}.yr{padding:50px 0 20px}.yr ol{height:230px}.yr li b{left:0;right:0;text-align:center;font-size:12.500px}.yr li span{left:0;right:0;text-align:center;font-size:13px}.yr p{padding:0 18px}.walk{display:block;padding:40px 18px 60px}.walk article{margin:0 0 40px!important}.walk article:nth-child(even){margin-left:18%!important}.walk h2{font-size:36px}.ask{padding:54px 18px}.ask .w,.own{grid-template-columns:1fr;gap:24px}.own{padding:60px 18px}footer{padding:0 18px 40px}}
+</style>
+</head>
+<body>
+<div class="demo"><span>Demo made for West Coast Power and Lighting. Not their official website.</span><a href="#owner">Are you the owner?</a></div>
+<section class="hero" id="top"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Huntington_Beach_Sunset_(52379686685).jpg/1920px-Huntington_Beach_Sunset_(52379686685).jpg" alt="Palm trees and the Huntington Beach pier in silhouette as the sun sets.">
+ <header><a class="mark" href="#top">West Coast<span>Power and Lighting</span></a><a href="tel:+17149690613">(714) 969-0613</a></header>
+ <div class="now"><p>Tonight in Huntington Beach the sun goes down at</p><h1 id="t">5:00<small>PM</small></h1><p>Your house has it from there.</p></div></section>
+<main>
+<p class="lead">Go out front tonight, about twenty minutes after that, and look back at your place. Can you find the keyhole? Can you see the step?</p>
+<section class="yr"><ol id="m"></ol><p>How late the light lasts here, on the 15th of each month. December is short. That's when people call us.</p></section>
+<section class="walk">
+ <article><h2>The step</h2><p>One low light on the edge of it does more than a floodlight over the garage.</p></article>
+ <article><h2>The front door</h2><p>Bright enough to find a key, not so bright that you can't see past it.</p></article>
+ <article><h2>The side yard</h2><p>Where the bins are, where the hose is, and where everybody trips. A light that comes on by itself.</p></article>
+ <article><h2>The patio</h2><p>We hold a builder's license as well as an electrician's, so the cover overhead and the lights under it can be one job with one phone number.</p></article>
+ <article><h2>Indoors</h2><p>Dimmers in the rooms you sit in. Panels, outlets and chargers in the rooms you don't.</p></article>
+</section>
+<section class="ask" id="ask"><div class="w"><h2>Send us a photo of it in the dark.</h2><div><a class="b" href="sms:+17149690613?&amp;body=Hi%2C%20here%27s%20my%20place%20after%20sunset.%20I%27d%20like%20better%20light%20at%20the%20">Text a photo</a><p>Or call (714) 969-0613. If something out there is sparking, smoking or smells burnt, or someone has been hurt by a shock, keep clear and call <a href="tel:911">911</a> first.</p></div></div></section>
+<section class="own" id="owner"><h2>Is this your company?</h2><div><p>The name, city, phone number, license number and issue date on this page are real. They come from the state's list, read on December 24, 2026. Your photos, prices, hours, reviews and the towns you cover are yours to add, and any line that isn't right gets changed.</p><p>If you want it, the strip at the top comes off and the site moves to your own web address. If you don't, reply to our text and we'll take it down.</p><p><a class="go" href="../../offer/?site=west-coast-power-and-lighting">See what's included</a></p></div></section>
+</main>
+<footer>West Coast Power and Lighting, Huntington Beach, California. License 1154820, B and C-10, issued May 8, 2026. The wording is a sample.<br>Sample picture: Huntington Beach at sunset by Chad Davis, Wikimedia Commons (CC BY 2.0, cropped). Sunset times are worked out for Huntington Beach and can be a minute or two off.</footer>
+<script>
+{ // sunset for 33.66 N, 118.00 W, from the usual almanac formula
+const set=(y,m,d)=>{const R=Math.PI/180,N=Math.round((Date.UTC(y,m,d)-Date.UTC(y,0,0))/864e5),t=N+(18+118/15)/24,M=.9856*t-3.289,L=(M+1.916*Math.sin(M*R)+.02*Math.sin(2*M*R)+282.634+360)%360;let A=(Math.atan(.91764*Math.tan(L*R))/R+360)%360;A=(A+Math.floor(L/90)*90-Math.floor(A/90)*90)/15;const s=.39782*Math.sin(L*R),c=Math.cos(Math.asin(s)),H=Math.acos((Math.cos(90.833*R)-s*Math.sin(33.66*R))/(c*Math.cos(33.66*R)))/R/15;return new Date(Date.UTC(y,m,d)+(((H+A-.06571*t-6.622+118/15)%24+24)%24+(0))*36e5+(((H+A-.06571*t-6.622+118/15)%24+24)%24<12?864e5:0))};
+const f=(d,o)=>new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'2-digit',...o}).format(d);
+const [mm,dd,yy]=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',month:'numeric',day:'numeric',year:'numeric'}).format(new Date()).split('/').map(Number);
+const t=document.getElementById('t');t.firstChild.data=f(set(yy,mm-1,dd)).replace(/\s*PM/,'');
+const names='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+document.getElementById('m').innerHTML=names.map((n,i)=>{const s=f(set(yy,i,15)).replace(/\s*PM/,''),[h,q]=s.split(':').map(Number),v=(h*60+q-270)/(490-270)*78;return `<li${i===mm-1?' class="on"':''}><i style="height:${v}%"></i><b style="top:calc(${v}% + 6px)">${s}</b><span>${n}</span></li>`}).join('')}
+</script>
+<nav class="stick" aria-label="Contact"><a href="tel:+17149690613">Call</a><a href="#ask">Text</a></nav>
+</body>
+</html>

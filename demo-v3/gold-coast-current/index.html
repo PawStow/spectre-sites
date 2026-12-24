@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Coast Current, Costa Mesa</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Demo website made for Gold Coast Current. Not their official site.">
+<meta property="og:title" content="Gold Coast Current"><meta property="og:description" content="Demo website. Not their official site.">
+<style>
+@font-face{font-family:"I";font-weight:400;font-style:normal;src:url(../fonts/im-fell-dw-pica-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"I";font-weight:400;font-style:italic;src:url(../fonts/im-fell-dw-pica-latin-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"T";font-weight:400;font-style:normal;src:url(../fonts/tenor-sans-latin-400-normal.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body,h1,h2,h3,p,figure,ul,ol,dl,dd,table,blockquote{margin:0;padding:0}ul,ol{list-style:none}body{overflow-x:hidden}img{display:block;max-width:100%}a{color:inherit}h1,h2,h3{text-wrap:balance}p,li,dd,td{text-wrap:pretty}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.demo{display:flex;justify-content:space-between;gap:16px;padding:8px 24px;font-size:14px;line-height:1.35;background:#ffd95a;color:#1a1a1a}.demo a{white-space:nowrap}
+.stick{display:none}
+@media(max-width:820px){.demo{padding:8px 18px;font-size:13px}body{padding-bottom:58px}.stick{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:50;font-size:19px;line-height:1}.stick a{padding:20px 0 19px;text-align:center;text-decoration:none;font-weight:700}.stick a:first-child{background:#1d3f55;color:#f6eed6}.stick a:last-child{background:#b0307c;color:#fff}}
+</style>
+<style>
+:root{--land:#f1dfa6;--deep:#fdfefb;--sh:#b7d9e2;--ink:#1c2f3a;--mg:#a92a75}
+body{background:#fdfefb;color:var(--ink);font:400 18px/1.55 T,Optima,Arial,sans-serif}
+.ch{position:relative;border:14px solid #fdfefb;outline:1px solid var(--ink);outline-offset:-15px;overflow:hidden;background:var(--sh)}
+.ch>svg{display:block;width:100%;height:auto}
+.ch text{font-family:I,Georgia,serif}
+.ttl{position:absolute;left:5.400%;top:8%;text-align:center;width:min(36%,440px)}
+.ttl h1{font:400 clamp(40px,5.1vw,80px)/.88 I,serif;letter-spacing:-.02em}.ttl h1 span{display:block;font-style:italic;font-size:1.13em}
+.ttl p{font:italic 400 clamp(17px,1.4vw,21px)/1.35 I,serif;margin-top:14px}
+.ttl .n{font:400 clamp(24px,2.3vw,35px)/1 I,serif;display:inline-block;margin-top:12px}
+.key{max-width:1240px;margin:0 auto;padding:90px 34px 60px;display:grid;grid-template-columns:5fr 7fr;gap:56px}
+.key h2,.ask h2{font:400 clamp(40px,5vw,74px)/.95 I,serif;letter-spacing:-.025em}
+.key dl{border-top:1px solid var(--ink)}.key dl div{display:grid;grid-template-columns:190px 1fr;gap:20px;border-bottom:1px solid var(--ink);padding:15px 0}.key dt{font:italic 400 26px/1.15 I,serif;color:var(--mg)}
+.key .l p+p{margin-top:.8em}.key .l p:first-of-type{margin-top:20px}
+.ask{background:#1d3f55;color:#f6eed6}.ask>div{max-width:1240px;margin:0 auto;padding:80px 34px 86px;display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:end}
+.ask .n{display:block;font:400 44px/1 I,serif;margin-bottom:18px;white-space:nowrap}.ask p+p{margin-top:.8em}
+.own{max-width:1240px;margin:0 auto;padding:76px 34px;display:grid;grid-template-columns:5fr 7fr;gap:56px}.own h2{font:italic 400 40px/1 I,serif}.own p+p{margin-top:.8em}
+footer{max-width:1240px;margin:0 auto;padding:0 34px 46px;font-size:15px}
+.sm{display:none}
+@media(max-width:820px){.ch{border-width:8px;outline-offset:-9px}.ch>svg{width:215%;margin-left:-106%;margin-top:250px}.ttl{left:0;right:0;width:auto;top:26px;padding:0 20px}.ttl h1{font-size:54px}.key,.own,.ask>div{grid-template-columns:1fr;gap:26px;padding:56px 20px}.key dl div{grid-template-columns:122px 1fr;gap:12px}.key dt{font-size:22px}.ask .n{font-size:40px}footer{padding:0 20px 40px}}
+</style>
+</head>
+<body>
+<div class="demo"><span>Demo made for Gold Coast Current. Not their official website.</span><a href="#owner">Are you the owner?</a></div>
+<main>
+<section class="ch" id="top">
+<svg viewBox="0 0 1600 980" role="img" aria-label="A sea chart of a house. Each room is a stretch of water and the depths are in amps.">
+<defs><pattern id="d" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.100" fill="#1c2f3a" opacity=".5"/></pattern></defs>
+<path fill="#dcecee" d="M560 980C600 850 520 760 610 660 700 560 640 420 760 330 880 240 860 110 960 0H1600V980Z"/>
+<path fill="#fdfefb" d="M820 980C800 880 900 800 900 700 900 590 860 540 960 450 1060 360 1090 240 1180 160 1240 100 1230 40 1260 0H1600V980Z"/>
+<g fill="none" stroke="#5d8c9b" stroke-width="1.300"><path d="M560 980C600 850 520 760 610 660 700 560 640 420 760 330 880 240 860 110 960 0"/><path d="M820 980C800 880 900 800 900 700 900 590 860 540 960 450 1060 360 1090 240 1180 160 1240 100 1230 40 1260 0"/><path stroke-dasharray="10 6" d="M1130 980C1110 860 1200 800 1210 690 1225 560 1330 520 1390 420 1450 320 1430 160 1500 0"/></g>
+<path fill="#f1dfa6" stroke="#1c2f3a" stroke-width="2" d="M0 0H720C700 60 640 70 640 130 640 190 700 210 670 270 640 320 560 300 540 360 520 420 590 470 560 530 530 580 440 560 420 620 400 670 450 720 420 780 390 830 300 820 280 880 265 930 300 950 290 980H0Z"/>
+<path fill="url(#d)" d="M720 0C700 60 640 70 640 130 640 190 700 210 670 270 640 320 560 300 540 360 520 420 590 470 560 530 530 580 440 560 420 620 400 670 450 720 420 780 390 830 300 820 280 880 265 930 300 950 290 980H330C340 940 310 925 322 890 340 850 430 860 462 792 490 730 440 680 460 634 480 590 570 610 602 545 632 480 560 420 580 370 600 330 680 345 712 285 742 225 682 190 682 135 682 85 740 70 762 0Z"/>
+<path fill="#f1dfa6" stroke="#1c2f3a" stroke-width="2" d="M1010 640c30-22 74-14 88 14 14 30-14 60-50 60-40 0-68-52-38-74Z"/>
+<path d="M1010 640c30-22 74-14 88 14 14 30-14 60-50 60-40 0-68-52-38-74Z" transform="translate(-265 -170) scale(1.25)" fill="none" stroke="#a92a75" stroke-width="1.600" stroke-dasharray="3 6"/>
+<g fill="none" stroke="#a92a75" stroke-width="2.200"><path stroke-dasharray="16 7" d="M650 430C760 470 800 560 940 560S1180 470 1290 520 1420 700 1530 720"/><path d="m1504 698 28 22-34 11"/></g>
+<g fill="#a92a75" font-size="22" font-style="italic"><text x="1120" y="478" transform="rotate(-4 1120 478)">way in for the charger, 50 A</text></g>
+<g fill="#1c2f3a" font-style="italic"><text x="705" y="150" font-size="38" transform="rotate(-24 705 150)">Kitchen Shoals</text><text x="1210" y="620" font-size="58">Garage Deep</text><text x="470" y="695" font-size="34">Laundry Point</text><text x="985" y="775" font-size="28">Bathroom Reef</text><text x="985" y="803" font-size="21">keep dry, GFCI</text><text x="1010" y="210" font-size="33" transform="rotate(-38 1010 210)">Living Room Reach</text><text x="350" y="935" font-size="29">Attic Narrows</text><text x="1250" y="900" font-size="25">Old Hot Tub (wreck, may still be live)</text><text x="640" y="905" font-size="25">Bedroom Sound</text></g>
+<g fill="#1c2f3a" font-size="25"><text x="730" y="245">20</text><text x="800" y="180">20</text><text x="700" y="330">20</text><text x="640" y="395">15</text><text x="845" y="110">20</text><text x="505" y="645">30</text><text x="560" y="740">30</text><text x="600" y="815">15</text><text x="700" y="780">15</text><text x="760" y="850">15</text><text x="500" y="905">15</text><text x="950" y="320">15</text><text x="1060" y="280">15</text><text x="880" y="420">15</text><text x="930" y="860">20</text><text x="1140" y="730">20</text><text x="1270" y="690">50</text><text x="1410" y="665">50</text><text x="1500" y="600">50</text><text x="1340" y="770">50</text><text x="1180" y="395">30</text><text x="1290" y="330">30</text><text x="1200" y="280">30</text><text x="1420" y="800">20</text><text x="790" y="660">15</text><text x="740" y="600">15</text></g>
+<g transform="translate(1300 860)" stroke="#1c2f3a" fill="none" stroke-width="2"><path d="M-70 10h60M-58 10l6-22M-40 10v-26M-24 10l-4-16"/></g>
+<g transform="translate(1415 215)"><g fill="none" stroke="#a92a75"><circle r="150" stroke-width="1.500"/><circle r="138" stroke-width="13" stroke-dasharray="1 5.020" opacity=".8"/><circle r="104" stroke-width="1"/></g><g fill="#a92a75"><path d="M0-128 15-15 0 0Z"/><path d="M0 128-15 15 0 0Z"/><path d="M128 0 15 15 0 0Z"/><path d="M-128 0-15-15 0 0Z"/></g><g fill="#fdfefb" stroke="#a92a75"><path d="M0-128-15-15 0 0Z"/><path d="M0 128 15 15 0 0Z"/><path d="M128 0 15-15 0 0Z"/><path d="M-128 0-15 15 0 0Z"/></g><g fill="#a92a75" font-size="23" text-anchor="middle"><text y="-160">ON</text><text y="180">OFF</text></g></g>
+<g transform="translate(560 500)"><circle r="6" fill="#1c2f3a"/><path d="M0 0 60-26 66 8Z" fill="#a92a75" opacity=".55"/><text x="-150" y="8" font-size="24" fill="#1c2f3a">Panel Light</text></g>
+</svg>
+<div class="ttl"><h1>Gold Coast<span>Current</span></h1><p>A chart of the usual house in Costa Mesa. Depths are in amps.</p><a class="n" href="tel:+19495147656">949.514.7656</a></div>
+</section>
+<section class="key"><div class="l"><h2>Most houses don't come with a chart.</h2><p>You find out where the shallow parts are by running aground, usually with a hair dryer.</p><p>We're electricians. We'll put in the outlet, the light or the charger, and we'll leave you a map of what runs where, drawn for your house.</p><p>This one's a sample, and so is the wording.</p></div>
+<dl><div><dt>Shoals</dt><dd>Too little for what's on it. Kitchens, mostly. We add a circuit.</dd></div><div><dt>Reef</dt><dd>Water and power close together. Needs a GFCI, the outlet with the two little buttons.</dd></div><div><dt>Wreck</dt><dd>Something that's gone but still wired. We find the end and make it safe.</dd></div><div><dt>Deep water</dt><dd>Where the big loads belong. Car, oven, dryer.</dd></div><div><dt>Light</dt><dd>The panel. You should be able to find it in the dark, and read it.</dd></div></dl></section>
+<section class="ask" id="ask"><div><h2>Run aground?</h2><div><a class="n" href="tel:+19495147656">949.514.7656</a><p><a href="sms:+19495147656?&amp;body=Hi%2C%20I%27m%20in%20Costa%20Mesa.%20We%27ve%20lost%20power%20in%20the%20">Text us</a> which part of the house, and what was running.</p><p>Burning smell, smoke, sparks, or someone hurt by a shock: abandon ship and call <a href="tel:911">911</a>.</p></div></div></section>
+<section class="own" id="owner"><h2>Is this your ship?</h2><div><p>The name, city, phone number, license number and issue date on this page are real. They come from the state's list, read on December 24, 2026. Your photos, prices, hours, reviews and the towns you cover are yours to add, and any line that isn't right gets changed.</p><p>If you want it, the strip at the top comes off and the site moves to your own web address. If you don't, reply to our text and we'll take it down.</p><p><a class="go" href="../../offer/?site=gold-coast-current">See what's included</a></p></div></section>
+</main>
+<footer>Gold Coast Current, Costa Mesa, California. C-10 license 1152900, issued April 2, 2026.</footer>
+<nav class="stick" aria-label="Contact"><a href="tel:+19495147656">Call</a><a href="#ask">Text</a></nav>
+</body>
+</html>
