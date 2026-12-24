@@ -13,7 +13,7 @@
 @font-face{font-family:A;font-weight:400;font-style:italic;src:url(../fonts/alegreya-sans-latin-400-italic.woff2) format("woff2");font-display:swap}
 @font-face{font-family:A;font-weight:700;src:url(../fonts/alegreya-sans-latin-700-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:W;font-style:italic;font-weight:500;src:url(../fonts/alegreya-latin-500-italic.woff2) format("woff2");font-display:swap}
-:root{--ink:#1d2a3a;--soft:#56677b;--sky:#4a86c5;--pale:#dbe7f2;--foot:#c2553f}
+:root{--ink:#1d2a3a;--soft:#56677b;--sky:#0b78c8;--pale:#dbe7f2;--foot:#c2553f}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -24,19 +24,20 @@ a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
 .demo{background:#ffe07a;font-size:16px;line-height:1.3;padding:7px 28px;display:flex;justify-content:space-between;gap:16px}
 
 .hero{position:relative;color:#fff;background:var(--sky);min-height:min(100svh,900px);overflow:hidden;display:flex;flex-direction:column}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
-.hero header,.hero .say{position:relative}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(95deg,rgba(0,62,128,.42),rgba(0,62,128,0) 46%)}
+.hero header,.hero .say{position:relative;z-index:2}
 header{display:flex;justify-content:space-between;align-items:baseline;padding:26px 48px}
 .mark{font:italic 500 40px/1 W,Georgia,serif;text-decoration:none;letter-spacing:-.01em}
 .mark span{font:400 21px/1 A,sans-serif;letter-spacing:.01em;margin-left:5px}
 header a.t{font-size:23px}
-.say{padding:3.5vh 48px 0;max-width:760px}
-h1{font-weight:300;font-size:clamp(42px,5.4vw,80px);line-height:1.02;letter-spacing:-.018em}
-.say p{font-size:26px;line-height:1.35;margin-top:22px}
+.say{padding:3vh 0 0 48px;width:37vw}
+h1{font-weight:300;font-size:clamp(38px,4.45vw,84px);line-height:1.02;letter-spacing:-.018em}
+.say p{font-size:26px;line-height:1.35;margin-top:18px}
 
 .w{max-width:1200px;margin:0 auto;padding:0 48px}
 .why{display:grid;grid-template-columns:1fr 400px;gap:88px;padding-top:120px;align-items:start}
-h2{font-weight:300;font-size:clamp(36px,3.9vw,56px);line-height:1.07;letter-spacing:-.014em}
+h2{font-weight:300;font-size:clamp(36px,3.9vw,56px);line-height:1.07;letter-spacing:-.014em;text-wrap:balance}
 .why .c{padding-top:42px;max-width:35em}
 .why .c p{margin-top:1em}
 .why h2{max-width:11em}
@@ -50,7 +51,7 @@ h2{font-weight:300;font-size:clamp(36px,3.9vw,56px);line-height:1.07;letter-spac
 .hang ul{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);padding:0 1.5vw}
 .hang li{padding:46px 16px 0;position:relative;font-size:19px;line-height:1.42}
 .hang li:before{content:"";position:absolute;left:28px;top:0;width:1px;height:40px;background:var(--ink)}
-.hang li:nth-child(1){margin-top:30px}.hang li:nth-child(2){margin-top:58px}.hang li:nth-child(3){margin-top:70px}.hang li:nth-child(4){margin-top:64px}.hang li:nth-child(5){margin-top:41px}
+.hang li:nth-child(1){margin-top:18px}.hang li:nth-child(2){margin-top:53px}.hang li:nth-child(3){margin-top:70px}.hang li:nth-child(4){margin-top:70px}.hang li:nth-child(5){margin-top:53px}
 .hang li:nth-child(2):before{height:74px}.hang li:nth-child(2){padding-top:80px}
 .hang li:nth-child(4):before{height:22px}.hang li:nth-child(4){padding-top:28px}
 .hang li:nth-child(5):before{height:58px}.hang li:nth-child(5){padding-top:64px}
@@ -84,8 +85,8 @@ footer .cred{flex-basis:100%;font-size:15px;color:var(--soft);line-height:1.4;ma
  .demo{padding:7px 20px;font-size:14px}
  header{padding:20px}header a.t{display:none}.mark{font-size:36px}
  .hero{min-height:min(88svh,760px)}
- .hero>img{object-position:46% 100%;height:100%}
- .say{padding:8px 20px 0}h1{font-size:clamp(40px,11.4vw,62px)}.say p{font-size:22px;margin-top:14px}
+ .hero>img{object-position:44% 100%;height:78%;top:auto;bottom:0}.hero{background:#0a7fd0}.hero:before{display:none}
+ .say{padding:8px 20px 0;width:auto}h1{font-size:clamp(40px,11.4vw,62px)}.say p{font-size:22px;margin-top:14px}
  .w,.line h2{padding-left:20px;padding-right:20px}
  .why{grid-template-columns:1fr;gap:44px;padding-top:72px}.why .c{padding-top:0}.why figure{margin-left:22%}
  .line{padding-top:92px}
@@ -147,7 +148,7 @@ footer .cred{flex-basis:100%;font-size:15px;color:var(--soft);line-height:1.4;ma
 <figure class="bulb"><img loading="lazy" src="https://pd.w.org/2026/02/99269940c5dd5f962.23533553-2048x1365.jpg" srcset="https://pd.w.org/2026/02/99269940c5dd5f962.23533553-1536x1024.jpg 1536w,https://pd.w.org/2026/02/99269940c5dd5f962.23533553-2048x1365.jpg 2048w" sizes="100vw" alt="One bulb glowing against a plain white wall."><p>Some days it's one bulb. We'll come for that.</p></figure>
 
 <section class="w ask" id="ask">
- <form class="fill" id="f">Hi, it's <input id="n" aria-label="Your name" placeholder="your name" autocomplete="given-name"> in <input id="c" aria-label="Your city" value="Costa Mesa" style="width:5.2em">. <select id="a" aria-label="What"><option>An outlet<option>A light<option>A switch<option>A breaker<option>The panel</select> in <select id="r" aria-label="Where"><option>the kitchen<option>a bathroom<option>the bedroom<option>the living room<option>the garage<option>the yard</select> <select id="p" aria-label="What is wrong"><option>stopped working<option>keeps tripping<option>flickers<option>needs replacing<option value="warm">is buzzing<option value="warm">feels warm<option value="shock">gave me a shock<option value="burn">smells like burning</select>.</form>
+ <form class="fill" id="f">Hi, it's <input id="n" aria-label="Your name" placeholder="your name" autocomplete="given-name"> in <input id="c" aria-label="Your city" value="Costa Mesa">. <select id="a" aria-label="What"><option>An outlet<option>A light<option>A switch<option>A breaker<option>The panel</select> in <select id="r" aria-label="Where"><option>the kitchen<option>a bathroom<option>the bedroom<option>the living room<option>the garage<option>the yard</select> <select id="p" aria-label="What is wrong"><option>stopped working<option>keeps tripping<option>flickers<option>needs replacing<option value="warm">is buzzing<option value="warm">feels warm<option value="shock">gave me a shock<option value="burn">smells like burning</select>.</form>
  <p class="tip" id="tip" role="status"></p>
  <div class="go"><a class="b" id="go" href="sms:+19499228362">Text that to us</a><span>or call <a href="tel:+19499228362">949 922 8362</a></span></div>
 </section>
@@ -163,11 +164,11 @@ footer .cred{flex-basis:100%;font-size:15px;color:var(--soft);line-height:1.4;ma
 <script>
 {
 const $=i=>document.getElementById(i),sel=[$('a'),$('r'),$('p')],m=document.createElement('canvas').getContext('2d');
-const fit=s=>{const c=getComputedStyle(s);m.font=c.fontWeight+' '+c.fontSize+' '+c.fontFamily;s.style.width=Math.ceil(m.measureText(s.options[s.selectedIndex].text).width*.99+parseFloat(c.fontSize)*.3)+'px'};
+const fit=s=>{const c=getComputedStyle(s);m.font=c.fontWeight+' '+c.fontSize+' '+c.fontFamily;s.style.width=Math.ceil(m.measureText(s.options?s.options[s.selectedIndex].text:s.value||s.placeholder).width*.985+parseFloat(c.fontSize)*.24)+'px'};
 const tips={warm:'Stop using it, switch off its breaker if you can do that safely, and call instead of texting.',
  shock:'If anyone is hurt or feels unwell, call 911 now. Otherwise leave it alone and call us instead of texting.',
  burn:'Get everyone out and call 911 first. Do the same if you see smoke or sparks. Call us once you are safe.'};
-const run=()=>{sel.forEach(fit);const p=$('p'),k=p.value,n=$('n').value.trim(),c=$('c').value.trim(),g=$('go');
+const run=()=>{[...sel,$('n'),$('c')].forEach(fit);const p=$('p'),k=p.value,n=$('n').value.trim(),c=$('c').value.trim(),g=$('go');
  $('tip').textContent=tips[k]||'';
  const t='Hi, '+(n?"it's "+n+(c?' in '+c:''):(c?"I'm in "+c:"I need an electrician"))+'. '+sel[0].value+' in '+sel[1].value+' '+p.options[p.selectedIndex].text+'. When could you come and look?';
  if(k==='burn'){g.textContent='Call 911';g.href='tel:911'}

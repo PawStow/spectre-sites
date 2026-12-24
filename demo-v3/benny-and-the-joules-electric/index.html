@@ -19,6 +19,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--gold);color:var(--brown);font:400 18px/1.5 B,"Trebuchet MS",sans-serif}
 h1,h2,h3,p,figure,ol{margin:0;padding:0}
+p,.tr span{text-wrap:pretty}
 a{color:inherit}
 :focus-visible{outline:4px solid var(--teal);outline-offset:3px}
 .demo{background:var(--brown);color:var(--gold);font-size:14px;line-height:1.35;padding:8px 28px;display:flex;justify-content:space-between;gap:16px}
@@ -34,7 +35,7 @@ h1 .b{display:block;font-size:10.2vw;letter-spacing:-.015em;text-align:right;col
 @media(min-width:1500px){h1 .a{font-size:412px}h1 .b{font-size:153px}.poster>*{max-width:1444px;margin-left:auto;margin-right:auto}h1{margin-top:48px}h1 .b{margin-top:-24px}}
 .amp{position:relative;margin:-5.4vw -28px 0;height:clamp(230px,31vw,470px);max-width:none!important}
 .tone{position:absolute;inset:0;overflow:hidden;background:#fff;filter:contrast(9);mix-blend-mode:multiply}
-.tone img{width:100%;height:135%;object-fit:cover;object-position:0 38%;filter:grayscale(1) contrast(.9) brightness(1.12) blur(.6px);display:block;width:138%}
+.tone img{width:100%;height:135%;object-fit:cover;object-position:0 78%;margin-top:-6%;filter:grayscale(1) contrast(.9) brightness(1.12) blur(.6px);display:block;width:138%}
 .tone:after{content:"";position:absolute;inset:-60%;background:radial-gradient(circle at 50% 50%,#000,#fff 72%) 0 0/7px 7px;mix-blend-mode:hard-light;transform:rotate(27deg);opacity:.62}
 .amp:before{content:"";position:absolute;inset:0;background:linear-gradient(var(--gold),var(--orange) 34%)}
 .bill{background:var(--brown);color:var(--white);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 36px;padding:20px 28px 21px;font-size:clamp(21px,2vw,30px);line-height:1.05}
@@ -131,7 +132,7 @@ footer p{flex-basis:100%;font:400 14px/1.45 B,sans-serif;text-transform:none;mar
    <li><button class="tr" type="button" aria-pressed="false" data-t="a dead outlet"><i>1</i><span><b>Dead outlet</b><span>Try the reset button on the nearest bathroom outlet first. It's free.</span></span><em>Request</em></button></li>
    <li><button class="tr" type="button" aria-pressed="false" data-t="a breaker that won't stay on"><i>2</i><span><b>Breaker won't stay on</b><span>It's telling you something. Leave it off and call.</span></span><em>Request</em></button></li>
    <li><button class="tr" type="button" aria-pressed="false" data-t="a light that flickers"><i>3</i><span><b>Flicker</b><span>New bulb didn't fix it? Then it's the switch, the fixture or the wire.</span></span><em>Request</em></button></li>
-   <li><button class="tr" type="button" aria-pressed="false" data-t="burn" data-hot><i>4</i><span><b>Something smells hot</b><span>Don't wait on this one.</span></span><em>Request</em></button></li>
+   <li><button class="tr" type="button" aria-pressed="false" data-t="burn" data-hot><i>4</i><span><b>Something smells hot</b><span>Get everyone out, then call 911. Not us.</span></span><em>Request</em></button></li>
   </ol></div>
   <div><h3 class="s">Side B<small>It's new</small></h3><ol>
    <li><button class="tr" type="button" aria-pressed="false" data-t="a ceiling fan"><i>1</i><span><b>Ceiling fan</b><span>Hung from a box that's rated to hold a fan, so it doesn't wobble loose.</span></span><em>Request</em></button></li>
