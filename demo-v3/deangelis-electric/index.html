@@ -24,10 +24,9 @@ body,h1,h2,h3,p,figure,ul,ol,dl,dd,table,blockquote{margin:0;padding:0}ul,ol{lis
 body{background:#66736b;font:400 17px/1.5 Cou,"Courier New",monospace;color:#1d2540}
 .pad{position:relative;max-width:1060px;margin:64px auto 0;padding:0 20px}
 .sheet{position:relative;background:#fdfdfb;padding:44px 52px 40px;box-shadow:0 1px 0 #0002,0 18px 40px -18px #0009}
-.pad>.sheet:before,.pad>.sheet:after{content:"";position:absolute;z-index:-1;inset:0}
-.pad>.sheet:before{background:#f6e58a;transform:rotate(.8deg) translate(9px,9px)}
-.pad>.sheet:after{background:#f1b9bd;transform:rotate(-.9deg) translate(-7px,15px)}
-.wrap{position:relative;z-index:0}
+.wrap{position:relative;z-index:0;margin-bottom:30px}.wrap:before,.wrap:after{content:"";position:absolute;z-index:-1;inset:0;box-shadow:0 12px 30px -16px #0009}
+.wrap:before{background:#f6e58a;transform:rotate(.8deg) translate(9px,9px)}
+.wrap:after{background:#f1b9bd;transform:rotate(-.9deg) translate(-7px,15px)}
 .top{display:flex;justify-content:space-between;gap:30px;align-items:flex-start;color:#1f3b73;font-family:Arc,"Arial Narrow",sans-serif}
 .top b{display:block;font-size:44px;line-height:1;letter-spacing:-.01em}
 .top span{font-size:17px;line-height:1.35;display:block;margin-top:8px}
@@ -41,7 +40,7 @@ td:first-child,th:first-child{width:58px;text-align:center}td:nth-child(2){width
 tr.hw td{font:400 25px/1.12 Hand,cursive;color:#23439b;padding:9px 11px 7px}
 .sum{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;margin-top:20px;font:400 15px/1.4 Arc,sans-serif;color:#1f3b73}
 .stamp{font:700 25px/1 Arc,sans-serif;color:#b3252b;border:4px solid #b3252b;padding:10px 14px 9px;transform:rotate(-5deg);opacity:.85;white-space:nowrap}
-.pad.two{margin-top:120px}.two .sheet{background:#f8e996;padding-bottom:46px}.two .sheet:before,.two .sheet:after{display:none!important}
+.pad.two{margin-top:120px}.two .sheet{background:#f8e996;padding-bottom:46px}
 .two h2{font:700 38px/1.05 Arc,sans-serif;color:#1f3b73}
 .f{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin-top:20px}
 .f label{display:block;font:400 15px/1.3 Arc,sans-serif;color:#1f3b73;margin-top:14px}.f label.w{grid-column:1/-1}
@@ -58,7 +57,7 @@ footer{max-width:1020px;margin:56px auto 0;padding:0 40px 50px;color:#e7ece9;fon
 <body>
 <div class="demo"><span>Demo made for DeAngelis Electric. Not their official website.</span><a href="#owner">Are you the owner?</a></div>
 <main>
-<div class="pad"><div class="wrap sheet">
+<div class="pad"><div class="wrap"><div class="sheet">
  <div class="top"><div><b>DeAngelis Electric</b><span>Huntington Beach, California<br>Call or text <a href="tel:+17143938123">(714) 393-8123</a></span></div><div class="no"><small>State license, C-10</small>1088491</div></div>
  <h1>You get this in writing.</h1>
  <p class="in">What we did, what we found, and what we left alone. Written so you can read it a year from now without calling anybody.</p>
@@ -69,7 +68,7 @@ footer{max-width:1020px;margin:56px auto 0;padding:0 40px 50px;color:#e7ece9;fon
   <tr class="hw"><td>0</td><td>New panel</td><td>Yours is fine. Keep the money.</td></tr>
  </tbody></table>
  <div class="sum"><p>Sample ticket, to show how a job gets written up.<br>The prices column is the owner's to fill in.</p><span class="stamp">Customer copy</span></div>
-</div></div>
+</div></div></div>
 
 <div class="pad two" id="ask"><div class="sheet">
  <h2>Start a ticket</h2>
