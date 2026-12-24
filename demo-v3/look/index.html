@@ -2,5 +2,5 @@
 const s=new URLSearchParams(location.search).get('s');let y0=0,out=[];
 const add=(k,W,H,Z,C)=>new Promise(r=>{const d=document.createElement('div'),f=document.createElement('iframe');d.style.cssText=`left:${(k%C)*(W*Z+6)}px;top:${y0+Math.floor(k/C)*(H*Z+6)}px;width:${W*Z}px;height:${H*Z}px`;f.width=W;f.height=H;f.style.transform=`scale(${Z})`;f.src='../'+s+'/?v='+Date.now();d.append(f);a.append(d);f.onload=()=>{const w=f.contentWindow;w.document.documentElement.style.scrollBehavior='auto';w.document.querySelectorAll('img').forEach(i=>i.loading='eager');setTimeout(()=>{w.scrollTo(0,k*H);r([w.document.documentElement.scrollHeight,w.document.documentElement.scrollWidth])},900)}});
 const go=async(W,H,Z,C)=>{const [h,w]=await add(0,W,H,Z,C),N=Math.ceil(h/H);await Promise.all([...Array(N-1)].map((_,i)=>add(i+1,W,H,Z,C)));y0+=Math.ceil(N/C)*(H*Z+6)+10;out.push(h+'x'+w+(w>W?' OVERFLOW':''));};
-onload=async()=>{await go(1440,900,.435,3);await go(390,800,.6,8);document.body.style.height=y0+'px';document.getElementById('s').textContent=document.title='ready '+out.join(' ')}
+onload=async()=>{await new Promise(r=>setTimeout(r,2500));await go(1440,900,.435,3);await go(390,800,.6,8);document.body.style.height=y0+'px';document.getElementById('s').textContent=document.title='ready '+out.join(' ')}
 </script>
