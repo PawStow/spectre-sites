@@ -214,7 +214,7 @@ footer b{color:var(--ink)}
 <div class="head up"><h2>What have you noticed?</h2><p>Tap what fits. It writes the text for you, so nobody has to play phone tag.</p></div>
 <form class="ask" id="f">
 <div>
-<fieldset><legend>Something's wrong</legend><div class="opts"><label><input type="checkbox" name="see" value="a breaker that keeps tripping">A breaker keeps tripping</label><label><input type="checkbox" name="see" value="lights that flicker or dim">Lights flicker or dim</label><label><input type="checkbox" name="see" value="an outlet that feels warm" data-hot>An outlet feels warm</label><label><input type="checkbox" name="see" value="buzzing from an outlet or the panel" data-hot>Something buzzes</label><label><input type="checkbox" name="see" value="a burning smell" data-hot>I smell something burning</label><label><input type="checkbox" name="see" value="a small shock from a switch or appliance" data-hot>I got a small shock</label></div><p class="warn" id="warn">Stop using it and call instead of texting. If you see smoke, sparks or fire, get everyone out and call 911 first.</p></fieldset><fieldset><legend>Something new</legend><div class="opts"><label><input type="checkbox" name="want" value="a panel upgrade">A panel upgrade</label><label><input type="checkbox" name="want" value="an EV charger">An EV charger</label><label><input type="checkbox" name="want" value="new lighting">New lighting</label><label><input type="checkbox" name="want" value="outlets or switches">Outlets or switches</label><label><input type="checkbox" name="want" value="a remodel">A remodel</label></div></fieldset>
+<fieldset><legend>Something's wrong</legend><div class="opts"><label><input type="checkbox" name="see" value="a breaker that keeps tripping">A breaker keeps tripping</label><label><input type="checkbox" name="see" value="lights that flicker or dim">Lights flicker or dim</label><label><input type="checkbox" name="see" value="an outlet that feels warm" data-hot="1">An outlet feels warm</label><label><input type="checkbox" name="see" value="buzzing from an outlet or the panel" data-hot="1">Something buzzes</label><label><input type="checkbox" name="see" value="a burning smell" data-hot="3">I smell something burning</label><label><input type="checkbox" name="see" value="a small shock from a switch or appliance" data-hot="2">I got a small shock</label></div><p class="warn" id="warn" role="status" data-w1="Stop using it, switch off its breaker if you can do that safely, and call us instead of texting. If you see smoke or sparks, get everyone out and call 911." data-w2="If anyone is hurt or feels unwell, call 911 now. If not, don&#x27;t touch it again, and call us instead of texting." data-w3="Get everyone out and call 911 first. Do the same if you see smoke or sparks. Call us once you&#x27;re safe."></p></fieldset><fieldset><legend>Something new</legend><div class="opts"><label><input type="checkbox" name="want" value="a panel upgrade">A panel upgrade</label><label><input type="checkbox" name="want" value="an EV charger">An EV charger</label><label><input type="checkbox" name="want" value="new lighting">New lighting</label><label><input type="checkbox" name="want" value="outlets or switches">Outlets or switches</label><label><input type="checkbox" name="want" value="a remodel">A remodel</label></div></fieldset>
 <div class="pair"><label class="fld">Your name<input id="f-name" name="name" autocomplete="given-name"></label><label class="fld">Your city<input id="f-city" name="city" autocomplete="address-level2" placeholder="Seal Beach"></label></div>
 <label class="fld" style="margin-top:16px">Anything else<input id="f-more" name="more" placeholder="It started after we plugged in the space heater"></label>
 
@@ -249,6 +249,7 @@ if(house&&picks.length){
   if(!calm){let seen=false;const o=new IntersectionObserver(e=>{seen=e[0].isIntersecting},{threshold:.35});o.observe(house);setInterval(()=>{if(seen&&!held)show(picks[(i+1)%picks.length])},2600)}
 }
 const join=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const goText=by('go').innerHTML;
 const say=()=>{
   const v=n=>[...document.querySelectorAll('input[name='+n+']:checked')].map(x=>x.value),n=by('f-name').value.trim(),c=by('f-city').value.trim(),m=by('f-more').value.trim(),see=v('see'),want=v('want');
   let t='Hi'+(n?', this is '+n:'')+(c?' in '+c:'')+'.';
@@ -258,7 +259,9 @@ const say=()=>{
   if(m)t+=' '+m+(/[.!?]$/.test(m)?'':'.');
   t+=' When could you take a look?';
   by('bub').textContent=t;by('go').href='sms:+17143075612?&body='+encodeURIComponent(t);
-  const w=by('warn');if(w)w.classList.toggle('show',!!document.querySelector('input[data-hot]:checked'));
+  const w=by('warn'),g=by('go'),hot=Math.max(0,...[...document.querySelectorAll('input[data-hot]:checked')].map(x=>+x.dataset.hot));
+  if(w){w.classList.toggle('show',hot>0);w.textContent=hot?w.dataset['w'+hot]:''}
+  if(hot){g.textContent=hot>2?'Call 911':'Call instead';g.href=hot>2?'tel:911':'tel:+17143075612'}else g.innerHTML=goText;
 };
 by('f').addEventListener('input',say);by('f').addEventListener('submit',e=>{e.preventDefault();by('go').click()});say();
 }

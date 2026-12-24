@@ -214,7 +214,7 @@ footer b{color:var(--ink)}
 <div class="head up"><h2>Tell us what&#x27;s going on</h2><p>Tap what fits. It writes the text for you.</p></div>
 <form class="ask" id="f">
 <div>
-<fieldset><legend>Something's wrong</legend><div class="opts"><label><input type="checkbox" name="see" value="weak or warm air">Weak or warm air</label><label><input type="checkbox" name="see" value="new rattles or squeals">New rattles or squeals</label><label><input type="checkbox" name="see" value="bills that climb for no reason">Bills that climb for no reason</label><label><input type="checkbox" name="see" value="rooms that never feel right">Rooms that never feel right</label></div><p class="warn" id="warn">Smell gas? Leave the house, then call 911 or your gas company.</p></fieldset><fieldset><legend>Something new</legend><div class="opts"><label><input type="checkbox" name="want" value="ac repair">Ac repair</label><label><input type="checkbox" name="want" value="heating">Heating</label><label><input type="checkbox" name="want" value="tune-ups">Tune-ups</label><label><input type="checkbox" name="want" value="new systems">New systems</label></div></fieldset>
+<fieldset><legend>Something's wrong</legend><div class="opts"><label><input type="checkbox" name="see" value="weak or warm air">Weak or warm air</label><label><input type="checkbox" name="see" value="new rattles or squeals">New rattles or squeals</label><label><input type="checkbox" name="see" value="bills that climb for no reason">Bills that climb for no reason</label><label><input type="checkbox" name="see" value="rooms that never feel right">Rooms that never feel right</label></div><p class="warn" id="warn" role="status"></p></fieldset><fieldset><legend>Something new</legend><div class="opts"><label><input type="checkbox" name="want" value="ac repair">Ac repair</label><label><input type="checkbox" name="want" value="heating">Heating</label><label><input type="checkbox" name="want" value="tune-ups">Tune-ups</label><label><input type="checkbox" name="want" value="new systems">New systems</label></div></fieldset>
 <div class="pair"><label class="fld">Your name<input id="f-name" name="name" autocomplete="given-name"></label><label class="fld">Your city<input id="f-city" name="city" autocomplete="address-level2" placeholder="Costa Mesa"></label></div>
 <label class="fld" style="margin-top:16px">Anything else<input id="f-more" name="more" placeholder="The upstairs never cools down."></label>
 
@@ -249,6 +249,7 @@ if(house&&picks.length){
   if(!calm){let seen=false;const o=new IntersectionObserver(e=>{seen=e[0].isIntersecting},{threshold:.35});o.observe(house);setInterval(()=>{if(seen&&!held)show(picks[(i+1)%picks.length])},2600)}
 }
 const join=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const goText=by('go').innerHTML;
 const say=()=>{
   const v=n=>[...document.querySelectorAll('input[name='+n+']:checked')].map(x=>x.value),n=by('f-name').value.trim(),c=by('f-city').value.trim(),m=by('f-more').value.trim(),see=v('see'),want=v('want');
   let t='Hi'+(n?', this is '+n:'')+(c?' in '+c:'')+'.';
@@ -258,7 +259,9 @@ const say=()=>{
   if(m)t+=' '+m+(/[.!?]$/.test(m)?'':'.');
   t+=' When could you take a look?';
   by('bub').textContent=t;by('go').href='sms:+15550100142?&body='+encodeURIComponent(t);
-  const w=by('warn');if(w)w.classList.toggle('show',!!document.querySelector('input[data-hot]:checked'));
+  const w=by('warn'),g=by('go'),hot=Math.max(0,...[...document.querySelectorAll('input[data-hot]:checked')].map(x=>+x.dataset.hot));
+  if(w){w.classList.toggle('show',hot>0);w.textContent=hot?w.dataset['w'+hot]:''}
+  if(hot){g.textContent=hot>2?'Call 911':'Call instead';g.href=hot>2?'tel:911':'tel:+15550100142'}else g.innerHTML=goText;
 };
 by('f').addEventListener('input',say);by('f').addEventListener('submit',e=>{e.preventDefault();by('go').click()});say();
 }
