@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bridge City Electric, Huntington Beach</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Demo website made for Bridge City Electric. Not their official site.">
+<link rel="preconnect" href="https://thumb.wikimedia.org">
+<style>
+@font-face{font-family:Overpass;font-weight:400;src:url(../fonts/overpass-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Overpass;font-weight:700;src:url(../fonts/overpass-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Overpass;font-weight:900;src:url(../fonts/overpass-latin-900-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Hand;src:url(../fonts/architects-daughter-latin-400-normal.woff2) format("woff2");font-display:swap}
+:root{--ink:#141414;--paper:#efefec;--red:#b23a1e;--mid:#5d5d59}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 Overpass,Arial,sans-serif}
+a{color:inherit}
+h1,h2,h3,p,figure,dl,dd,ul{margin:0;padding:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.demo{background:#ffd84a;font-size:14px;line-height:1.35;padding:8px 24px;display:flex;justify-content:space-between;gap:16px}
+.hand{font-family:Hand,cursive}
+.in{padding:0 40px;max-width:1360px;margin:0 auto}
+
+header{display:flex;align-items:flex-end;justify-content:space-between;padding:22px 40px 20px;max-width:1440px;margin:0 auto}
+.mark{display:block;width:292px}
+.mark svg{display:block;width:100%;height:auto}
+.tel{text-align:right;font-weight:900;font-size:30px;line-height:1;text-decoration:none;letter-spacing:-.01em}
+.tel small{display:block;font-weight:400;font-size:14px;letter-spacing:0;margin-bottom:7px;color:var(--mid)}
+
+.pier{position:relative;max-width:1440px;margin:0 auto}
+.pier img{display:block;width:100%;height:auto;aspect-ratio:1280/1023}
+.pier .say{position:absolute;left:52%;top:7.5%;width:41%}
+h1{font-weight:900;font-size:clamp(40px,4.9vw,72px);line-height:1;letter-spacing:-.028em}
+.say p{margin-top:20px;font-size:21px;line-height:1.45;max-width:25em}
+.note{position:absolute;font-size:19px;line-height:1.15}
+.note svg{position:absolute;overflow:visible}
+.cap{font-size:14px;line-height:1.4;color:var(--mid);padding:10px 40px 0;max-width:1440px;margin:0 auto}
+
+.split{padding-top:112px}
+h2{font-weight:900;font-size:clamp(32px,3.5vw,50px);line-height:1.04;letter-spacing:-.022em}
+.split .top{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:start;margin-bottom:34px}
+.split .top p+p{margin-top:.8em}
+.draw svg{display:block;width:100%;height:auto}
+.draw .two{display:none}
+.t{font-family:Hand,cursive;font-size:19px;fill:var(--ink)}
+.r{fill:var(--red)}
+
+.calls{padding-top:118px}
+.calls h2{max-width:13em;margin-bottom:38px}
+.calls dl{border-top:3px solid var(--ink)}
+.calls dl>div{display:grid;grid-template-columns:5fr 6fr;gap:56px;padding:22px 0 20px;border-bottom:1px solid #b9b9b3}
+.calls dt{font-weight:700;font-size:24px;line-height:1.22;letter-spacing:-.01em}
+.calls dd{max-width:34em}
+.calls dd b{color:var(--red)}
+.fine{font-size:15px;color:var(--mid);margin-top:14px}
+
+.ask{margin-top:120px;background:#0b0b0b;color:#f3f3f0}
+.ask .g{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:44% 1fr}
+.ask figure{position:relative}
+.ask img{display:block;width:100%;height:100%;min-height:760px;object-fit:cover}
+.ask .b{padding:92px 40px 76px 72px}
+.ask .b>p{max-width:29em;margin-top:18px}
+.big{display:inline-block;margin:30px 0 34px;font-weight:900;font-size:clamp(40px,5vw,70px);line-height:1;letter-spacing:-.03em;text-decoration-thickness:4px;text-underline-offset:9px;white-space:nowrap}
+.ask ul{list-style:none;border-top:1px solid #55554f;max-width:560px}
+.ask li a{display:flex;justify-content:space-between;gap:20px;padding:15px 0 13px;border-bottom:1px solid #55554f;text-decoration:none}
+.ask li a:hover b,.ask li a:focus-visible b{text-decoration:underline;text-underline-offset:4px}
+.ask li span{color:#a9a9a3;font-size:16px;white-space:nowrap}
+.ask li.hot a{color:#ff9d80}.ask li.hot span{color:#ff9d80}
+.ask .shock{font-size:15px;color:#a9a9a3;margin-top:16px}
+
+.own{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:5fr 6fr;gap:56px}
+.own a.go{display:inline-block;margin-top:22px;background:var(--red);color:#fff;font-weight:700;padding:15px 22px 12px;text-decoration:none}
+.own li{list-style:none;padding:0 0 14px}
+.own h2{font-size:34px}
+
+.block{border:2px solid var(--ink);margin:0 40px 40px;display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;max-width:1360px}
+.block>div{padding:12px 16px 10px;border-left:1px solid var(--ink)}
+.block>div:first-child{border-left:0}
+.block small{display:block;font-size:13px;color:var(--mid);line-height:1.3}
+.block .hand{font-size:20px;line-height:1.3}
+.cred{padding:0 40px 60px;font-size:13px;line-height:1.5;color:var(--mid);max-width:1360px}
+.stick{display:none}
+@media(min-width:1440px){.block,.cred{margin-left:auto;margin-right:auto}.cred{padding-left:0}.block{width:1360px}.cred{width:1360px}}
+
+@media(max-width:820px){
+ .demo{padding:8px 18px;font-size:13px}
+ header{padding:18px 18px 16px;align-items:center}.mark{width:186px}.tel{display:none}
+ .pier{display:flex;flex-direction:column}
+ .pier .say{position:static;width:auto;padding:10px 18px 26px}
+ h1{font-size:clamp(42px,12.4vw,64px)}
+ .say p{font-size:19px}
+ .note{display:none}
+ .cap,.cred{padding-left:18px;padding-right:18px}
+ .in{padding-left:18px;padding-right:18px}
+ .split{padding-top:72px}.split .top,.calls dl>div,.own{grid-template-columns:1fr;gap:14px}
+ .draw .one{display:none}.draw .two{display:block}.draw .two+.two{margin-top:26px}
+ .t{font-size:21px}
+ .calls{padding-top:76px}.calls dt{font-size:22px}
+ .ask{margin-top:76px}.ask .g{grid-template-columns:1fr}.ask img{min-height:0;aspect-ratio:1/1.05}
+ .ask .b{padding:44px 18px 48px}
+ .own{padding-top:60px;padding-bottom:60px}
+ .block{margin:0 18px 26px;grid-template-columns:1fr 1fr}.block>div{border-left:0;border-top:1px solid var(--ink)}.block>div:first-child{grid-column:1/-1;border-top:0}.block>div:nth-child(3),.block>div:last-child{border-left:1px solid var(--ink)}
+ .block>div:nth-child(4){grid-column:1/-1;border-left:0}
+ .cred{padding-bottom:110px}
+ .stick{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:5}
+ .stick a{padding:17px 0 14px;text-align:center;font-weight:700;text-decoration:none;color:#fff;background:var(--ink)}
+ .stick a:first-child{background:var(--red)}
+}
+</style>
+</head>
+<body>
+<div class="demo"><span>Demo made for Bridge City Electric. Not their official website.</span><a href="#owner">Are you the owner?</a></div>
+
+<header>
+ <a class="mark" href="#top" aria-label="Bridge City Electric">
+  <svg viewBox="0 0 292 78" fill="none" aria-hidden="true">
+   <text x="0" y="31" font-family="Overpass,Arial" font-weight="900" font-size="35.500" letter-spacing="-.8" fill="#141414">BRIDGE CITY</text>
+   <path d="M0 39.500h292" stroke="#141414" stroke-width="5"/>
+   <path d="M0 42v4h6c12 0 19 8 19 20v12h8V66c0-12 8-20 20-20s20 8 20 20v12h8V66c0-12 8-20 20-20s20 8 20 20v12h8V66c0-12 8-20 20-20s20 8 20 20v12h8V66c0-12 8-20 20-20h95v-4Z" fill="#141414"/>
+   <text x="204" y="70" font-family="Overpass,Arial" font-weight="700" font-size="22" letter-spacing=".2" fill="#b23a1e">Electric</text>
+  </svg></a>
+ <a class="tel" href="tel:+17149453701"><small>Call or text, Huntington Beach</small>(714) 945-3701</a>
+</header>
+
+<main id="top">
+<section class="pier">
+ <div class="say">
+  <h1>Somebody wired every lamp on that pier.</h1>
+  <p>Somebody ought to look at the outlet behind your fridge, too. That one's more our size. Homes and shops in Huntington Beach.</p>
+ </div>
+ <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/GROUND_VIEW_OF_PIER%2C_LOOKING_SOUTH_FROM_WATERLINE%3B_SHOWING_LIFEGUARD_TOWER_TO_END_OF_PIER_-_Huntington_Beach_Municipal_Pier%2C_Pacific_Coast_Highway_at_Main_Street%2C_Huntington_HAER_CAL%2C30-HUBE%2C1-11.tif/lossy-page1-1280px-thumbnail.tif.jpg" width="1280" height="1023" alt="Black and white photo of the old Huntington Beach pier at low tide, a line of tall lamps along its deck and gulls on the wet sand.">
+ <div class="note hand" style="left:80%;top:71%;width:170px">gulls: not our department
+  <svg width="60" height="70" style="left:-44px;top:-52px" viewBox="0 0 60 70" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M40 62C24 54 14 38 11 14M4 23l7-10 9 8"/></svg>
+ </div>
+</section>
+<p class="cap">The old Huntington Beach pier, from the government's engineering record of it. Photo by William B. Dewey.</p>
+
+<section class="split in" id="split">
+ <div class="top">
+  <h2>Which part is Edison's, and which part is yours?</h2>
+  <div>
+   <p>Edison looks after the pole, the wire to your house and the meter itself. After that it's your house, and that includes the box the meter plugs into.</p>
+   <p>So if the trouble is on the red side of this drawing, Edison will tell you to find an electrician.</p>
+  </div>
+ </div>
+ <div class="draw">
+  <svg class="one" viewBox="0 0 1280 470" role="img" aria-label="Drawing. Edison owns the pole, the wire to the house and the meter. You own the meter box, the panel, and every outlet and light after it.">
+   <g id="dwg" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 392c70-3 150 3 240-1s190 3 270 0 210 3 330 0 260 2 416-1" stroke="#141414" stroke-width="2"/>
+    <g stroke="#141414" stroke-width="2.500">
+     <path d="M118 392 122 52h11l5 340M66 84h124M80 84V73m22 11V73m62 11V73m18 11V73M72 112h110M128 84l-34 28m38-28 34 28"/>
+     <path d="M143 136h30v52h-30zM150 136v-10m15 10v-10M143 147h30"/>
+     <path d="M182 73C320 150 440 168 560 143" stroke-width="3"/>
+     <circle cx="575" cy="262" r="15" stroke-width="3"/>
+    </g>
+    <g stroke="#b23a1e" stroke-width="3">
+     <path d="M560 143q3-14 15-13t10 14M575 150v88M557 238h36v52h-36zM575 290v32h84"/>
+     <path d="M659 226h62v112h-62zM669 236h42v92h-42zM680 250v66m20-66v66M674 254h12m-12 11h12m-12 11h12m-12 11h12m-12 11h12M694 254h12m-12 11h12m-12 11h12m-12 11h12m-12 11h12"/>
+     <path d="M690 226v-24h136v26M690 202h388v40M690 202h260v112M1078 202h96v96"/>
+     <path d="M808 228h36l12 24h-60zM820 258v7m-14-9-4 6m30-6 4 6"/>
+     <path d="M936 314h28v40h-28zM945 323v7m10-7v7M945 339v7m10-7v7"/>
+     <path d="M1062 242h32v44h-32zM1078 286c0 22 22 14 22 36s-14 20-14 34"/>
+     <path d="M1160 298h28v40h-28zM1169 307v7m10-7v7M1169 323v7m10-7v7"/>
+    </g>
+    <path d="M604 392V166l-32 8 236-118 440 112-24 2v222" stroke="#141414" stroke-width="2"/>
+    <g stroke="#141414" stroke-width="1.500"><path d="M128 428h452M128 419v18M580 419v18M128 428l10-5m-10 5 10 5M580 428l-10-5m10 5-10 5"/></g>
+    <g stroke="#b23a1e" stroke-width="1.500"><path d="M586 428h640M586 419v18M1226 419v18M586 428l10-5m-10 5 10 5M1226 428l-10-5m10 5-10 5"/></g>
+    <g stroke="none">
+     <text class="t" x="196" y="172">transformer</text>
+     <text class="t" x="318" y="122">wire to your house</text>
+     <text class="t" x="482" y="268" >meter</text><text class="t r" x="462" y="318">meter box</text>
+     <text class="t r" x="662" y="362">panel</text>
+     <text class="t r" x="868" y="248">kitchen light</text>
+     <text class="t r" x="892" y="378">outlets</text>
+     <text class="t r" x="1024" y="378">car charger</text>
+     <text class="t r" x="1140" y="360">sink</text>
+     <text class="t" x="310" y="456">Edison's</text>
+     <text class="t r" x="832" y="456">yours, so call us</text>
+    </g>
+   </g>
+  </svg>
+  <svg class="two" viewBox="40 30 600 440" aria-hidden="true"><use href="#dwg"/></svg>
+  <svg class="two" viewBox="540 30 720 440" aria-hidden="true"><use href="#dwg"/></svg>
+ </div>
+</section>
+
+<section class="calls in" id="calls">
+ <h2>Five things people call about, and what they usually turn out to be</h2>
+ <dl>
+  <div><dt>The breaker trips when the toaster and the microwave run together</dt><dd>Two hungry appliances sharing one circuit. The breaker is doing its job. The fix is usually another circuit, not a bigger breaker.</dd></div>
+  <div><dt>Half the house went dark and half didn't</dt><dd>Power comes in on two lines, and you may have lost one. Turn off the big appliances. <b>Call Edison first, then us,</b> because it can be either side of the meter.</dd></div>
+  <div><dt>The bathroom outlet is dead and nothing tripped</dt><dd>Something probably did. Look for an outlet with a small reset button, often in another bathroom or the garage, and press it. If it won't stay in, call.</dd></div>
+  <div><dt>The car charger wants 240 volts</dt><dd>The first question is whether your panel has room. We add up what the house already uses before anybody talks about a new panel.</dd></div>
+  <div><dt>Lights dip when the air conditioner starts</dt><dd>A blink can be normal. If it's new, or getting worse, a loose connection is one of the reasons, and that's worth a visit.</dd></div>
+ </dl>
+ <p class="fine">Sample wording. The owner reads every line and changes what isn't right.</p>
+</section>
+
+<section class="ask" id="ask"><div class="g">
+ <figure><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/AERIAL_VIEW_OF_PIER%2C_LOOKING_NORTHEAST%2C_WITH_CITY_OF_HUNTINGTON_BEACH_IN_BACKGROUND_-_Huntington_Beach_Municipal_Pier%2C_Pacific_Coast_Highway_at_Main_Street%2C_Huntington_Beach%2C_HAER_CAL%2C30-HUBE%2C1-5.tif/lossy-page1-1280px-thumbnail.tif.jpg" alt="The old pier from the air, with Main Street and Huntington Beach behind it."></figure>
+ <div class="b">
+  <h2>Your street is up there somewhere.</h2>
+  <p>Call and tell us what it's doing. If you'd rather text, send a photo of the panel with its door open. It answers half our questions.</p>
+  <a class="big" href="tel:+17149453701">714 945-3701</a>
+  <ul>
+   <li><a href="sms:+17149453701?&body=Hi%2C%20I%27m%20in%20Huntington%20Beach.%20A%20breaker%20keeps%20tripping.%20When%20could%20you%20take%20a%20look%3F"><b>A breaker keeps tripping</b><span>text this</span></a></li>
+   <li><a href="sms:+17149453701?&body=Hi%2C%20I%27m%20in%20Huntington%20Beach.%20Part%20of%20the%20house%20has%20no%20power.%20When%20could%20you%20take%20a%20look%3F"><b>Part of the house has no power</b><span>text this</span></a></li>
+   <li><a href="sms:+17149453701?&body=Hi%2C%20I%27m%20in%20Huntington%20Beach%20and%20I%27d%20like%20a%20price%20on%20some%20new%20work%3A%20"><b>I want something new put in</b><span>text this</span></a></li>
+   <li class="hot"><a href="tel:911"><b>I smell burning, or see smoke or sparks</b><span>get out, call 911</span></a></li>
+  </ul>
+  <p class="shock">Someone got a shock and is hurt or feels unwell? That's 911 as well. We come after.</p>
+ </div>
+</div></section>
+
+<section class="own in" id="owner">
+ <div><h2>Is this your company?</h2><a class="go" href="../../offer/?site=bridge-city-electric">See what's included</a></div>
+ <div><ul>
+  <li>Your name, city, phone, license number and issue date are real. They came from the state's list on December 24, 2026.</li>
+  <li>The rest waits for you: the work you want, your photos, your reviews, your hours, how far you'll drive.</li>
+  <li>Want it? The yellow strip goes and it moves to your own web address. Don't? Reply to our text and the page comes down.</li>
+ </ul></div>
+</section>
+</main>
+
+<footer>
+ <div class="block">
+  <div><small>Name of works</small><span class="hand">Bridge City Electric, Huntington Beach, Calif.</span></div>
+  <div><small>State license</small><span class="hand">C-10 no. 1094379</span></div>
+  <div><small>Issued</small><span class="hand">22 July 2022</span></div>
+  <div><small>Telephone</small><a class="hand" href="tel:+17149453701">714 945-3701</a></div>
+ </div>
+ <p class="cred">Sample pictures: Huntington Beach Municipal Pier, William B. Dewey for the Historic American Engineering Record, Library of Congress (CA-80). Public domain. They show the pier, not this company's work.</p>
+</footer>
+<div class="stick"><a href="tel:+17149453701">Call</a><a href="#ask">Text</a></div>
+</body>
+</html>
