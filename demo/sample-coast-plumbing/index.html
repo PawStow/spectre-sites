@@ -25,7 +25,7 @@ a{color:inherit}
 h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.06;text-wrap:balance;letter-spacing:0}
 h1{font-size:clamp(calc(2.5rem*1.18),calc(6vw*1.18),calc(4.4rem*1.18))}
 h2{font-size:clamp(calc(1.9rem*1.18),calc(3.6vw*1.18),calc(2.9rem*1.18))}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:var(--r);font:650 17px/1.2 var(--body);text-decoration:none;cursor:pointer;background:var(--brand);color:#fff;transition:transform .12s ease-out,filter .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:var(--r);font:650 17px/1.2 var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;background:var(--brand);color:#fff;transition:transform .12s ease-out,filter .2s}
 .btn:active{transform:scale(.97)}
 @media(hover:hover){.btn:hover{filter:brightness(1.08)}}
 .btn svg{width:20px;height:20px;flex:none}
@@ -127,8 +127,8 @@ footer b{color:var(--ink)}
   .hero{min-height:0;display:block}
   .hero::before{background:linear-gradient(rgba(0,0,0,.34),transparent 62%)}
   .hero .w{padding-block:36px min(76vw,330px);gap:18px}
-  .hero .btn{flex:1 1 150px}
-  .scene{inset:auto 0 0;height:100%}
+  .hero .btn{flex:1 1 auto}
+  .scene{inset:0 auto auto -340px;width:calc(100% + 340px)}
   .sw{position:absolute;left:20px;bottom:18px;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.7)}
   .bar{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:3fr 2fr;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--rule)}
   .bar .btn:last-child{background:var(--deep)}
